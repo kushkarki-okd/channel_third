@@ -1,0 +1,11 @@
+<!-- chat_app/templates/chat/index.html -->
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Enter Chat Room</h2>
+    <form onsubmit="event.preventDefault(); window.location.href='/chat/' + document.getElementById('room-name').value + '/';">
+        <input type="text" id="room-name" placeholder="Room name">
+        <button type="submit">Join</button>
+    </form>
+</body>
+</html>
